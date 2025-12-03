@@ -1,0 +1,6 @@
+# NY Family Law Paralegal Tools
+# Core dependencies (no external dependencies required for basic functionality)
+
+# Optional dependencies for enhanced features
+# python-dateutil>=2.8.0  # For advanced date calculations
+# rich>=13.0.0  # For CLI formatting
